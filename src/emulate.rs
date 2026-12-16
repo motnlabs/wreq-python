@@ -57,6 +57,8 @@ define_enum!(
     Chrome154,
     Chrome155,
     Chrome157,
+    Chrome158,
+    Chrome159,
 
     Edge101,
     Edge122,
